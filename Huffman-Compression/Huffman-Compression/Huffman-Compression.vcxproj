@@ -141,9 +141,10 @@
   <ItemGroup>
     <ClCompile Include="huffman.cpp" />
     <ClCompile Include="node.cpp" />
-    <ClCompile Include="Source1.cpp" />
+    <ClCompile Include="Compression.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Compression.h" />
     <ClInclude Include="huffman.h" />
     <ClInclude Include="node.h" />
   </ItemGroup>
