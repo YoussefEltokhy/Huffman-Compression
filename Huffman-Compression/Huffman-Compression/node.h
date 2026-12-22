@@ -16,4 +16,6 @@ struct Node {
     }
 };
 
+
+
 bool countFrequencies(string filename, int freq[256]);
